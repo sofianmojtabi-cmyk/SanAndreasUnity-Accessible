@@ -1,0 +1,53 @@
+name: unity-android
+# Builds the Android player of SanAndreasUnity-Accessible.
+# Needs a Unity Personal licence in repository secrets (UNITY_LICENSE, UNITY_EMAIL, UNITY_PASSWORD).
+# Docs/ACCESSIBILITY.md explains how to produce UNITY_LICENSE once. Without it this workflow stops
+# before spending a runner, and says why.
+on:
+  workflow_dispatch:
+  push:
+    branches: [ accessibility ]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: licence present?
+        id: licence
+        run: |
+          if [ -z "${{ secrets.UNITY_LICENSE }}" ]; then
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::UNITY_LICENSE is not set. See Docs/ACCESSIBILITY.md, step 1."
+          else
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.licence.outputs.present == 'true'
+        with:
+          submodules: recursive
+          lfs: true
+      - uses: actions/cache@v4
+        if: steps.licence.outputs.present == 'true'
+        with:
+          path: Library
+          key: Library-Android-${{ hashFiles('Assets/**', 'Packages/**', 'ProjectSettings/**') }}
+          restore-keys: Library-Android-
+      - name: build apk
+        if: steps.licence.outputs.present == 'true'
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          targetPlatform: Android
+          unityVersion: 2020.3.26f1
+          androidTargetSdkVersion: 34
+          androidMinSdkVersion: 24
+          buildMethod: SanAndreasUnity.Editor.BuildScripts.BuildAndroid
+      - uses: actions/upload-artifact@v4
+        if: steps.licence.outputs.present == 'true'
+        with:
+          name: sanandreasunity-accessible-apk
+          path: build/Android/*.apk

@@ -1,0 +1,895 @@
+{
+ "voice": "fish-darija-female",
+ "lines": [
+  {
+   "id": "here",
+   "cat": "core",
+   "text": "هنا"
+  },
+  {
+   "id": "close",
+   "cat": "core",
+   "text": "قريب"
+  },
+  {
+   "id": "far",
+   "cat": "core",
+   "text": "بعيد شوية"
+  },
+  {
+   "id": "vclose",
+   "cat": "core",
+   "text": "قريب بزاف"
+  },
+  {
+   "id": "blocked",
+   "cat": "core",
+   "text": "الطريق مسدودة"
+  },
+  {
+   "id": "clear",
+   "cat": "core",
+   "text": "الطريق محلولة"
+  },
+  {
+   "id": "nobody",
+   "cat": "core",
+   "text": "ما كاين حتى حد"
+  },
+  {
+   "id": "nothing",
+   "cat": "core",
+   "text": "ما كاين والو"
+  },
+  {
+   "id": "dunno",
+   "cat": "core",
+   "text": "ما عرفتش"
+  },
+  {
+   "id": "nofact",
+   "cat": "core",
+   "text": "ما عندي الجواب"
+  },
+  {
+   "id": "straight",
+   "cat": "core",
+   "text": "سير نيشان"
+  },
+  {
+   "id": "left",
+   "cat": "core",
+   "text": "دور على ليسر"
+  },
+  {
+   "id": "right",
+   "cat": "core",
+   "text": "دور على ليمن"
+  },
+  {
+   "id": "stop",
+   "cat": "core",
+   "text": "وقف"
+  },
+  {
+   "id": "slow",
+   "cat": "core",
+   "text": "سير بشوية"
+  },
+  {
+   "id": "wait",
+   "cat": "core",
+   "text": "تسنى شوية"
+  },
+  {
+   "id": "go",
+   "cat": "core",
+   "text": "سير"
+  },
+  {
+   "id": "welcome",
+   "cat": "core",
+   "text": "مرحبا بيك"
+  },
+  {
+   "id": "thisstreet",
+   "cat": "core",
+   "text": "هاد الزنقة"
+  },
+  {
+   "id": "onright",
+   "cat": "core",
+   "text": "على ليمنك"
+  },
+  {
+   "id": "onleft",
+   "cat": "core",
+   "text": "على ليسرك"
+  },
+  {
+   "id": "ahead",
+   "cat": "core",
+   "text": "قدامك"
+  },
+  {
+   "id": "behind",
+   "cat": "core",
+   "text": "وراك"
+  },
+  {
+   "id": "m10",
+   "cat": "dist",
+   "text": "عشر متر"
+  },
+  {
+   "id": "m20",
+   "cat": "dist",
+   "text": "عشرين متر"
+  },
+  {
+   "id": "m30",
+   "cat": "dist",
+   "text": "تلاتين متر"
+  },
+  {
+   "id": "m50",
+   "cat": "dist",
+   "text": "خمسين متر"
+  },
+  {
+   "id": "m100",
+   "cat": "dist",
+   "text": "مية متر"
+  },
+  {
+   "id": "m200",
+   "cat": "dist",
+   "text": "ميتين متر"
+  },
+  {
+   "id": "m500",
+   "cat": "dist",
+   "text": "خمسماية متر"
+  },
+  {
+   "id": "km1",
+   "cat": "dist",
+   "text": "كيلومتر"
+  },
+  {
+   "id": "p_market",
+   "cat": "place",
+   "text": "السوق"
+  },
+  {
+   "id": "p_supermarket",
+   "cat": "place",
+   "text": "السوق"
+  },
+  {
+   "id": "p_cafe",
+   "cat": "place",
+   "text": "القهوة"
+  },
+  {
+   "id": "p_restaurant",
+   "cat": "place",
+   "text": "المطعم"
+  },
+  {
+   "id": "p_fast_food",
+   "cat": "place",
+   "text": "الماكلة"
+  },
+  {
+   "id": "p_bakery",
+   "cat": "place",
+   "text": "الفران"
+  },
+  {
+   "id": "p_bar",
+   "cat": "place",
+   "text": "البار"
+  },
+  {
+   "id": "p_taxi",
+   "cat": "place",
+   "text": "الطاكسي"
+  },
+  {
+   "id": "p_police",
+   "cat": "place",
+   "text": "البوليس"
+  },
+  {
+   "id": "p_hospital",
+   "cat": "place",
+   "text": "السبيطار"
+  },
+  {
+   "id": "p_pharmacy",
+   "cat": "place",
+   "text": "الفارماسيان"
+  },
+  {
+   "id": "p_bank",
+   "cat": "place",
+   "text": "البنكة"
+  },
+  {
+   "id": "p_place_of_worship",
+   "cat": "place",
+   "text": "الجامع"
+  },
+  {
+   "id": "p_school",
+   "cat": "place",
+   "text": "المدرسة"
+  },
+  {
+   "id": "p_hotel",
+   "cat": "place",
+   "text": "الفندق"
+  },
+  {
+   "id": "p_guest_house",
+   "cat": "place",
+   "text": "الدار"
+  },
+  {
+   "id": "p_viewpoint",
+   "cat": "place",
+   "text": "المنظر"
+  },
+  {
+   "id": "st_000",
+   "cat": "street",
+   "text": "زنقة سقاية جديدة",
+   "src": "Rue Seqaya Jdida"
+  },
+  {
+   "id": "st_001",
+   "cat": "street",
+   "text": "زنقة رومانة",
+   "src": "Rue Roumana"
+  },
+  {
+   "id": "st_002",
+   "cat": "street",
+   "text": "زنقة لوكوس",
+   "src": "Rue Lokous"
+  },
+  {
+   "id": "st_003",
+   "cat": "street",
+   "text": "زنقة تيجانية",
+   "src": "Rue Tijania"
+  },
+  {
+   "id": "st_004",
+   "cat": "street",
+   "text": "زنقة سبو",
+   "src": "Rue Sebou زنقة سبو"
+  },
+  {
+   "id": "st_005",
+   "cat": "street",
+   "text": "زنقة الناصرية",
+   "src": "Rue Nasiria"
+  },
+  {
+   "id": "st_006",
+   "cat": "street",
+   "text": "زنقة مصطفى الدكالي",
+   "src": "Rue Mostafa Doukkali"
+  },
+  {
+   "id": "st_007",
+   "cat": "street",
+   "text": "زنقة بن عبد الصادق",
+   "src": "Rue Ben Abdessadak"
+  },
+  {
+   "id": "st_008",
+   "cat": "street",
+   "text": "زنقة عقبة زايدة",
+   "src": "Rue Akba Zaida"
+  },
+  {
+   "id": "st_009",
+   "cat": "street",
+   "text": "زنقة النجارين",
+   "src": "Rue Nejjarine"
+  },
+  {
+   "id": "st_010",
+   "cat": "street",
+   "text": "زنقة إيطاليا",
+   "src": "Rue d'Italie"
+  },
+  {
+   "id": "st_011",
+   "cat": "street",
+   "text": "شارع جوسافات",
+   "src": "Avenue Josafat"
+  },
+  {
+   "id": "st_012",
+   "cat": "street",
+   "text": "زنقة ابن بطوطة",
+   "src": "Rue Ibn Batouta زنقة ابن بطوطة"
+  },
+  {
+   "id": "st_013",
+   "cat": "street",
+   "text": "زنقة كوسة",
+   "src": "Rue Kousse"
+  },
+  {
+   "id": "st_014",
+   "cat": "street",
+   "text": "زنقة الشرفا جديد",
+   "src": "Rue Chorfa Jdid"
+  },
+  {
+   "id": "st_015",
+   "cat": "street",
+   "text": "شارع ابن العبار",
+   "src": "Avenue Ibn Al Abbar"
+  },
+  {
+   "id": "st_016",
+   "cat": "street",
+   "text": "زنقة قصبة",
+   "src": "Rue de la Kasbah"
+  },
+  {
+   "id": "st_017",
+   "cat": "street",
+   "text": "زنقة سميهي",
+   "src": "Rue Smihi"
+  },
+  {
+   "id": "st_018",
+   "cat": "street",
+   "text": "زنقة ملاوية",
+   "src": "Rue Melwiya"
+  },
+  {
+   "id": "st_019",
+   "cat": "street",
+   "text": "زنقة الموحدين",
+   "src": "Rue Al Mouahidines"
+  },
+  {
+   "id": "st_020",
+   "cat": "street",
+   "text": "زنقة بوصلهام",
+   "src": "Rue Bouselham"
+  },
+  {
+   "id": "st_021",
+   "cat": "street",
+   "text": "زنقة سيدي حسني",
+   "src": "Rue Sidi Hassani"
+  },
+  {
+   "id": "st_022",
+   "cat": "street",
+   "text": "زنقة باب ال عسة",
+   "src": "Rue Bab El Assa"
+  },
+  {
+   "id": "st_023",
+   "cat": "street",
+   "text": "زنقة سيدي محمد بن علال",
+   "src": "Rue Sidi Mohamed Ben Allal"
+  },
+  {
+   "id": "st_024",
+   "cat": "street",
+   "text": "زنقة سيدي خليل",
+   "src": "Rue Sidi Khalil"
+  },
+  {
+   "id": "st_025",
+   "cat": "street",
+   "text": "زنقة قادرية",
+   "src": "Rue Kadiria"
+  },
+  {
+   "id": "st_026",
+   "cat": "street",
+   "text": "زنقة صياغين",
+   "src": "Rue Siaghine"
+  },
+  {
+   "id": "st_027",
+   "cat": "street",
+   "text": "زنقة الكنيس",
+   "src": "Rue Synagogues"
+  },
+  {
+   "id": "st_028",
+   "cat": "street",
+   "text": "زنقة طواحين بن هاشمي",
+   "src": "Rue Touahine Ben Hachemi"
+  },
+  {
+   "id": "st_029",
+   "cat": "street",
+   "text": "زنقة كوميرس",
+   "src": "Rue du Commerce"
+  },
+  {
+   "id": "st_030",
+   "cat": "street",
+   "text": "زنقة عمرة",
+   "src": "Rue Amrah"
+  },
+  {
+   "id": "st_031",
+   "cat": "street",
+   "text": "زنقة الواد",
+   "src": "Rue Al Oued"
+  },
+  {
+   "id": "st_032",
+   "cat": "street",
+   "text": "زنقة بن أبو",
+   "src": "Rue Ben Abou"
+  },
+  {
+   "id": "st_033",
+   "cat": "street",
+   "text": "زنقة سمارين",
+   "src": "Rue Smarine"
+  },
+  {
+   "id": "st_034",
+   "cat": "street",
+   "text": "زنقة خاتمي",
+   "src": "Rue Khatimi"
+  },
+  {
+   "id": "st_035",
+   "cat": "street",
+   "text": "زنقة غزة",
+   "src": "Rue Ghaza"
+  },
+  {
+   "id": "st_036",
+   "cat": "street",
+   "text": "ساحة سوق داكهيل",
+   "src": "Place Souk Dakhel"
+  },
+  {
+   "id": "st_037",
+   "cat": "street",
+   "text": "زنقة منار",
+   "src": "Rue Mnar"
+  },
+  {
+   "id": "st_038",
+   "cat": "street",
+   "text": "زنقة وراحة",
+   "src": "Rue Waraha"
+  },
+  {
+   "id": "st_039",
+   "cat": "street",
+   "text": "زنقة البحر",
+   "src": "Rue de la Marine"
+  },
+  {
+   "id": "st_040",
+   "cat": "street",
+   "text": "زنقة وزان",
+   "src": "Rue Ouezzane زنقة وزان"
+  },
+  {
+   "id": "st_041",
+   "cat": "street",
+   "text": "زنقة سيكا",
+   "src": "Rue Sekka"
+  },
+  {
+   "id": "st_042",
+   "cat": "street",
+   "text": "ساحة عمرة",
+   "src": "Place Amrah"
+  },
+  {
+   "id": "st_043",
+   "cat": "street",
+   "text": "زنقة ريكيواك",
+   "src": "Rue Rekiouak"
+  },
+  {
+   "id": "st_044",
+   "cat": "street",
+   "text": "زنقة كادي تيلامكاني",
+   "src": "Rue Kadi Telemcani"
+  },
+  {
+   "id": "st_045",
+   "cat": "street",
+   "text": "زنقة غورنا",
+   "src": "Rue Gorna"
+  },
+  {
+   "id": "st_046",
+   "cat": "street",
+   "text": "زنقة بوكوجا",
+   "src": "Rue Boukouja"
+  },
+  {
+   "id": "st_047",
+   "cat": "street",
+   "text": "زنقة شيكه محمد بن سيديك",
+   "src": "Rue Cheikh Mohamed Ben Seddik"
+  },
+  {
+   "id": "st_048",
+   "cat": "street",
+   "text": "ساحة أبريل",
+   "src": "Place du 9 Avril"
+  },
+  {
+   "id": "st_049",
+   "cat": "street",
+   "text": "زنقة موكهتار اهارداني",
+   "src": "Rue Mokhtar Ahardane"
+  },
+  {
+   "id": "st_050",
+   "cat": "street",
+   "text": "زنقة الكادي",
+   "src": "Rue Alkadi"
+  },
+  {
+   "id": "st_051",
+   "cat": "street",
+   "text": "زنقة محمد بيرغاش",
+   "src": "Rue Mohamed Bergach"
+  },
+  {
+   "id": "st_052",
+   "cat": "street",
+   "text": "زنقة تناكير",
+   "src": "Rue Tnaker"
+  },
+  {
+   "id": "st_053",
+   "cat": "street",
+   "text": "زنقة أحمد بن اجيدا",
+   "src": "Rue Ahmed Ben Ajida"
+  },
+  {
+   "id": "st_054",
+   "cat": "street",
+   "text": "زنقة زيتوني",
+   "src": "Rue Zaitouni"
+  },
+  {
+   "id": "st_055",
+   "cat": "street",
+   "text": "زنقة وادراس",
+   "src": "Rue Ouadrass"
+  },
+  {
+   "id": "st_056",
+   "cat": "street",
+   "text": "زنقة الابيداني",
+   "src": "Rue Al Abidine"
+  },
+  {
+   "id": "st_057",
+   "cat": "street",
+   "text": "زنقة سيدي بوركيا",
+   "src": "Rue Sidi Bourqia"
+  },
+  {
+   "id": "st_058",
+   "cat": "street",
+   "text": "زنقة واد",
+   "src": "Rue Ouad"
+  },
+  {
+   "id": "st_059",
+   "cat": "street",
+   "text": "زنقة كسيرا",
+   "src": "Rue Ksira"
+  },
+  {
+   "id": "st_060",
+   "cat": "street",
+   "text": "زنقة البحر",
+   "src": "Rue de la Plage"
+  },
+  {
+   "id": "st_061",
+   "cat": "street",
+   "text": "ساحة تاكادوم",
+   "src": "Place Takadoum"
+  },
+  {
+   "id": "st_062",
+   "cat": "street",
+   "text": "زنقة انجرا",
+   "src": "Rue Anjra"
+  },
+  {
+   "id": "st_063",
+   "cat": "street",
+   "text": "زنقة بورتوكال",
+   "src": "Rue Bortokal"
+  },
+  {
+   "id": "st_064",
+   "cat": "street",
+   "text": "زنقة براميل",
+   "src": "Rue Bramel"
+  },
+  {
+   "id": "st_065",
+   "cat": "street",
+   "text": "زنقة سان فرانكيسكو",
+   "src": "Rue San Francisco"
+  },
+  {
+   "id": "st_066",
+   "cat": "street",
+   "text": "زنقة ابديساماد غانون",
+   "src": "Rue Abdessamad Genoun"
+  },
+  {
+   "id": "st_067",
+   "cat": "street",
+   "text": "زنقة دار بارود",
+   "src": "Rue Dar Baroud"
+  },
+  {
+   "id": "st_068",
+   "cat": "street",
+   "text": "زنقة الحرية",
+   "src": "Rue de la liberté"
+  },
+  {
+   "id": "st_069",
+   "cat": "street",
+   "text": "زنقة رياد سولتان",
+   "src": "Rue Riad Sultan"
+  },
+  {
+   "id": "st_070",
+   "cat": "street",
+   "text": "زنقة سيدي موسا",
+   "src": "Rue Sidi Moussa"
+  },
+  {
+   "id": "st_071",
+   "cat": "street",
+   "text": "زنقة مولاي سلاماني",
+   "src": "Rue Moulay Slimane"
+  },
+  {
+   "id": "st_072",
+   "cat": "street",
+   "text": "زنقة سكيريدج",
+   "src": "Rue Skiredj"
+  },
+  {
+   "id": "st_073",
+   "cat": "street",
+   "text": "زانكات امريكا",
+   "src": "Zankat Amreeka"
+  },
+  {
+   "id": "st_074",
+   "cat": "street",
+   "text": "زنقة تامساماني",
+   "src": "Rue Temsamani"
+  },
+  {
+   "id": "st_075",
+   "cat": "street",
+   "text": "زنقة سال",
+   "src": "Rue de Salé"
+  },
+  {
+   "id": "st_076",
+   "cat": "street",
+   "text": "زنقة فور",
+   "src": "Rue du Four"
+  },
+  {
+   "id": "st_077",
+   "cat": "street",
+   "text": "زنقة بن اليل",
+   "src": "Rue Ben Alil"
+  },
+  {
+   "id": "st_078",
+   "cat": "street",
+   "text": "زنقة دار دباغه",
+   "src": "Rue Dar Dbagh"
+  },
+  {
+   "id": "st_079",
+   "cat": "street",
+   "text": "تيراسي بورج ال هاجوي",
+   "src": "Terrasse Borj al-Hajoui"
+  },
+  {
+   "id": "st_080",
+   "cat": "street",
+   "text": "زنقة لاهنوت",
+   "src": "Rue Lahnot"
+  },
+  {
+   "id": "st_081",
+   "cat": "street",
+   "text": "زنقة النجليز",
+   "src": "Rue d'Angleterre"
+  },
+  {
+   "id": "st_082",
+   "cat": "street",
+   "text": "زنقة كشيا",
+   "src": "Rue Kchia"
+  },
+  {
+   "id": "st_083",
+   "cat": "street",
+   "text": "زنقة امام لايتي",
+   "src": "Rue Imam Layti"
+  },
+  {
+   "id": "st_084",
+   "cat": "street",
+   "text": "زنقة تانيري",
+   "src": "Rue de la Tannerie"
+  },
+  {
+   "id": "st_085",
+   "cat": "street",
+   "text": "زنقة بوهاشام",
+   "src": "Rue Bouhachem"
+  },
+  {
+   "id": "st_086",
+   "cat": "street",
+   "text": "زنقة كهالوني",
+   "src": "Rue Khalouni"
+  },
+  {
+   "id": "st_087",
+   "cat": "street",
+   "text": "زنقة سانيا",
+   "src": "Rue Sania"
+  },
+  {
+   "id": "st_088",
+   "cat": "street",
+   "text": "يسكاليرس دو باب بهار",
+   "src": "Les Escaliers du Bab Bhar"
+  },
+  {
+   "id": "st_089",
+   "cat": "street",
+   "text": "زنقة كوسور",
+   "src": "Rue Koussour"
+  },
+  {
+   "id": "st_090",
+   "cat": "street",
+   "text": "زنقة امسروك",
+   "src": "Rue Amsrok"
+  },
+  {
+   "id": "st_091",
+   "cat": "street",
+   "text": "دروج الأمريكية",
+   "src": "American Steps دروج الأمريكية"
+  },
+  {
+   "id": "st_092",
+   "cat": "street",
+   "text": "زنقة بورجي",
+   "src": "Rue Borji"
+  },
+  {
+   "id": "st_093",
+   "cat": "street",
+   "text": "شارع هاواري",
+   "src": "Avenue Haouari"
+  },
+  {
+   "id": "st_094",
+   "cat": "street",
+   "text": "حمام اهارار",
+   "src": "Hammam Aharrar"
+  },
+  {
+   "id": "st_095",
+   "cat": "street",
+   "text": "زنقة بورتوغال",
+   "src": "Rue Portugal"
+  },
+  {
+   "id": "st_096",
+   "cat": "street",
+   "text": "زنقة بوكناديل",
+   "src": "Rue Bouknadel"
+  },
+  {
+   "id": "st_097",
+   "cat": "street",
+   "text": "الكرنيش",
+   "src": "La Corniche الكرنيش"
+  },
+  {
+   "id": "st_098",
+   "cat": "street",
+   "text": "زنقة واليلي",
+   "src": "Rue Oualili"
+  },
+  {
+   "id": "st_099",
+   "cat": "street",
+   "text": "زنقة اساد ابن ال فارات",
+   "src": "Rue Assad Ibn Al Farrat"
+  },
+  {
+   "id": "st_100",
+   "cat": "street",
+   "text": "شارع محمد السادس",
+   "src": "Avenue Mohammed VI شارع محمد السادس"
+  },
+  {
+   "id": "st_101",
+   "cat": "street",
+   "text": "زنقة أمريكا دو سود",
+   "src": "Rue Amerique du Sud"
+  },
+  {
+   "id": "st_102",
+   "cat": "street",
+   "text": "شارع الحرية",
+   "src": "Rue de la Liberté شارع الحرية"
+  },
+  {
+   "id": "st_103",
+   "cat": "street",
+   "text": "زنقة هولاندي",
+   "src": "Rue Hollande"
+  },
+  {
+   "id": "st_104",
+   "cat": "street",
+   "text": "زنقة شكيب أرسلان",
+   "src": "Rue Chakib Arsalane"
+  },
+  {
+   "id": "tut1",
+   "cat": "system",
+   "text": "دابا نبداو. اليد اليسر كتمشي، واليد اليمن كتسول."
+  },
+  {
+   "id": "tut2",
+   "cat": "system",
+   "text": "حط صبعك فالجهة اليسر وجرّو فين ما بغيتي."
+  },
+  {
+   "id": "tut3",
+   "cat": "system",
+   "text": "ضغطة وحدة فين أنا، جوج ضغطات شكون حداك، جوج صوابع شنو حواليك، تلاتة الطريق للهدف."
+  },
+  {
+   "id": "tut4",
+   "cat": "system",
+   "text": "الدليل ما كيهضرش حتى تسولو."
+  }
+ ]
+}
