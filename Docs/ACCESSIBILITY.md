@@ -45,6 +45,5 @@ first run. This project cannot and will not ship those files.
 
 ## Step 3 — what is still missing
 
-- A `SanAndreasUnity.Editor.BuildScripts.BuildAndroid` editor method (the workflow names it).
 - An `IWorldFacts` implementation over the game's map, zones and peds.
 - The clip bank is already in `Assets/Resources/Audio/Guide/` (157 clips, Mashriqi voice).
